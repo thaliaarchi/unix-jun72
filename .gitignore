@@ -1,0 +1,7 @@
+/build/
+!/build/Makefile
+/images/
+/tools/mkfs
+/tools/ml
+/tools/apout/apout
+*.DSYM/
